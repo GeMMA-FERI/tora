@@ -13,7 +13,7 @@
     "copy": "rm -rf C:/Gitlab/gf-extensions/_build/x64/Release/bin/GF.Extensions.PyTorch & cp -R C:/GitHub/tora/extensions/_build/x64/Debug/bin/GF.Extensions.PyTorch C:/Gitlab/gf-extensions/_build/x64/Release/bin/GF.Extensions.PyTorch"
   },
   "dependencies": {
-    "yaml": "^2.8.1"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@types/node": "^24.6.1",
